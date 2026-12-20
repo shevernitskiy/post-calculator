@@ -1,6 +1,6 @@
 {
   "name": "@shevernitskiy/post-calculator",
-  "version": "0.1.3",
+  "version": "0.2.0",
   "exports": "./src/main.ts",
   "exclude": ["npm", "node_modules", "scripts", "tests", "run.ts", ".github", "tsconfig.json", "package.json"]
 }
